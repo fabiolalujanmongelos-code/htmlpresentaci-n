@@ -1,0 +1,54 @@
+#hola {
+    width: 30%;
+     float:left;
+     border: dashed;
+     margin: 1em;
+}
+#adiós {
+    width: 30%;
+    float:left;
+    border: dashed;
+    margin: 1em;
+}
+#cosapendeja {
+    border: dashed;
+    width: 30px;
+    padding: 5px;
+    font-family: Arial;
+    background: #dbcaca;
+    width: 200px;
+    float:left;
+    margin: 1em;
+}
+
+#cosapendeja h3 {
+    background: rgb(240, 164, 164);
+    color: white;
+    font-size: 14px;
+    padding: 3px;
+    margin: 5px 0;
+}
+
+#cosapendeja input[type="text"] {
+    border: 1px solid gray;
+}
+
+#cosapendeja a {
+    color: rgb(104, 62, 62);
+}
+
+#uwu{
+    width: 900px;       
+    margin: 0 auto;  
+    background-image: url(https://ccdn.lezhin.com/v2/comics/4760730702249984/images/wide.jpg?updated=1627970433660);
+    background-size: 1290px;
+     border-radius: 8px;
+     height: 50px;
+}
+#uwu h1 {
+    color:rgb(143, 49, 49)
+}
+#header h1 {
+    color:rgb(95, 35, 35)
+
+}
